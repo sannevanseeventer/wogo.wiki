@@ -28,4 +28,4 @@ Maroussia had de volgende punten als feedback op de detailpagina van Sanne:
 - Icons aanpassen bij de titels in Figma.
 
 # Vrijdag 1-05-2024
-## Design Review met Berat
+## Design review met Berat
