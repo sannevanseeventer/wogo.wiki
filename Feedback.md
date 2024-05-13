@@ -27,5 +27,5 @@ Maroussia had de volgende punten als feedback op de detailpagina van Sanne:
 - Maak duidelijk welke tijden de walk gehouden wordt zodat de gebruiker makkelijker kan zien welke tijden ze kunnen boeken.
 - Icons aanpassen bij de titels in Figma.
 
-# Vrijdag 1-05-2024
-## Design review met Berat
+# Woensdag 1-05-2024
+## Design review met Berat.
