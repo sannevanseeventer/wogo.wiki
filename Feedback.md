@@ -1,7 +1,5 @@
 🕛 **22-04-2024 t/m 26-04-2024**
 
-# Maandag 26-04-2024
-
 ## Feedback sessie met opdrachtgever (online)
 Op 26-04 hebben wij om een meeting gehad met de opdrachtgever. In deze meeting hebben we kennis gemaakt met de opdrachtgever. Daarnaast hebben we individueel ons werk gepresenteerd aan de opdrachtgever. Michelle heeft haar (live) homepage laten zien die ze gebouwd heeft. Trisjan liet zijn design zien van de kaarten en het overzichtspagina die hij in Figma heeft gemaakt. Ik heb mijn design gepresenteerd van de detailpagina gemaakt in Figma. Wij hebben per persoon nuttige feedback gekregen uit deze meeting en Maroussia was erg blij met de gemaakte designs. 
 
@@ -28,5 +26,4 @@ Maroussia had de volgende punten als feedback op de detailpagina:
 - Maak duidelijk welke tijden de walk gehouden wordt zodat de gebruiker makkelijker kan zien welke tijden ze kunnen boeken.
 - Icons aanpassen bij de titels in Figma.
 
-# Woensdag 1-05-2024
 ## Design review met Berat.
