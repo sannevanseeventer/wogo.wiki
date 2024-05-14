@@ -50,9 +50,9 @@ Taken Michelle:
 
 
 **Welke lessen kunnen we trekken uit zowel onze successen als mislukkingen?**
-Michelle: Het inschatten van taken was niet reëel, waardoor er meer taken opstapelden dan verwacht en sommige taken vertraging opliepen.
-Trisjan: Het ontbreken van benodigde data verhinderde voortgang; in de toekomst zou dit eerder aangekaart moeten worden door Trisjan.
-Sanne: Door teveel informatie in het projectboard was voor mij grip krijgen op het overzicht erg lastig in het begin, daarnaast inefficiëntie in de dubbele repo's waardoor ik het werk teveel voor mij heb uitgeschoven en te lang heb gewacht tot dit opgelost zou worden. 
+* Michelle: Het inschatten van taken was niet reëel, waardoor er meer taken opstapelden dan verwacht en sommige taken vertraging opliepen.
+* Trisjan: Het ontbreken van benodigde data verhinderde voortgang; in de toekomst zou dit eerder aangekaart moeten worden door Trisjan.
+* Sanne: Door teveel informatie in het projectboard was voor mij grip krijgen op het overzicht erg lastig in het begin, daarnaast inefficiëntie in de dubbele repo's waardoor ik het werk teveel voor mij heb uitgeschoven en te lang heb gewacht tot dit opgelost zou worden. 
 
 
 **Hoe kunnen we deze lessen toepassen in toekomstige projecten?**
