@@ -27,3 +27,7 @@ Maroussia had de volgende punten als feedback op de detailpagina:
 - Icons aanpassen bij de titels in Figma.
 
 ## Design review met Berat.
+
+### Wogo
+
+### Individueel project
